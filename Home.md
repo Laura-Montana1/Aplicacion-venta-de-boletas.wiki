@@ -1,12 +1,12 @@
-## # Proyecto de Eventos 
+## Proyecto de Eventos 
 
 Ingenieros:
 
 | Nombres | Correo | Rol |
 |-----------|-----------|-----------|
-| Juan Arenas  | Fila 1 B  | Fila 1 C  |
-| Laura Montaña | Fila 2 B  | Fila 2 C  |
-| Laura Peréz | Fila 2 B  | Fila 2 C  |
+| Juan Arenas  | juan  | Desarrollador  |
+| Laura Montaña | laurag-montanag@unilibre.edu.co | Desarrollador |
+| Laura Peréz | laurad-perez@unilibre.edu.co  | Desarrollador  |
 
 
 Universidad Libre de Colombia - 2026
