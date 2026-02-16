@@ -4,7 +4,7 @@ Ingenieros:
 
 | Nombres | Correo | Rol |
 |-----------|-----------|-----------|
-| Juan Arenas  | juan  | Desarrollador  |
+| Juan Arenas  | juanf-arenasp@unilibre.edu.co  | Desarrollador  |
 | Laura Montaña | laurag-montanag@unilibre.edu.co | Desarrollador |
 | Laura Peréz | laurad-perez@unilibre.edu.co  | Desarrollador  |
 
