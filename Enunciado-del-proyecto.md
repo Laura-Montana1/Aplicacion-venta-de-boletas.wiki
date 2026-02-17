@@ -1,0 +1,9 @@
+Una organización dedicada a la realización de eventos culturales y espectáculos requiere un sistema que le permita gestionar de manera eficiente la creación de eventos, la administración de boletas y el registro de compras y pagos. Actualmente, el manejo manual de esta información genera dificultades en el control de disponibilidad y en la consulta de transacciones realizadas.
+
+El sistema deberá permitir crear eventos registrando nombre, fecha, hora, lugar y patrocinador. Cada evento contará con tres zonas obligatorias: Zona A ($200.000), Zona B ($100.000) y Zona C ($50.000), cada una con una cantidad definida de boletas disponibles.
+
+Los usuarios podrán reservar y comprar boletas seleccionando el evento, la zona y la cantidad deseada, con un máximo de 10 boletas por compra, incluso si pertenecen a diferentes zonas. Para realizar la reserva deberán ingresar su nombre y número de identificación. Las boletas permanecerán reservadas durante 24 horas; si no se registra el pago dentro de ese plazo, la compra será cancelada automáticamente y las boletas volverán a estar disponibles.
+
+El sistema también permitirá registrar el pago ingresando el número de identificación del comprador, el método de pago (crédito, débito o PSE), el comprobante y el valor pagado. El pago solo será válido si coincide exactamente con el valor total de la compra y se permitirá un único registro por transacción.
+
+Finalmente, el sistema permitirá consultar los eventos disponibles y visualizar el historial de compras realizadas, mostrando la información del evento, las boletas adquiridas, el valor total y el estado de cada compra, organizadas desde la más reciente hasta la más antigua.
