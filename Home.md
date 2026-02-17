@@ -1,6 +1,4 @@
-## Proyecto de Eventos 
-
-Ingenieros:
+## Aplicación venta de boletas
 
 | Nombres | Correo | Rol |
 |-----------|-----------|-----------|
