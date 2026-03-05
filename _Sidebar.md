@@ -5,10 +5,12 @@
 ***
 #### Analisis
 * [Requerimientos](Requerimientos)
-* [Casos de Uso](Casos-de-Uso)
 * [Listado Historias de usuario](Listado-Historias-de-usuario)
 
 ***
 
 #### Diseño UML de la solucion
 * [Diseño](Diseño)
+
+#### Version anterior
+* [Casos de Uso](Casos-de-Uso)
