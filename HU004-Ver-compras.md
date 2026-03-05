@@ -1,7 +1,7 @@
 | Identificador | HU002 |
 |---------------|--------|
 | Nombre | Ver listado de compras de boletas |
-| Descripción | Como usuario quisiera ver el listado de las compras de boletas de los eventos que he realizado para consultar su información y estado: debe mostrar nombre del evento, numero de boletas compradas, ubicaciones (Ejemplo: K11), valor que se debe pagar, el estado (reservada, pagada o cancelado por no pago), fecha del evento. Ordenadas por fecha la más reciente.. |
+| Descripción | Como usuario quiero ver el listado de las compras de boletas de los eventos que he realizado para consultar su información y estado: debe mostrar nombre del evento, numero de boletas compradas, ubicaciones (Ejemplo: K11), valor que se debe pagar, el estado (reservada, pagada o cancelado por no pago), fecha del evento. Ordenadas por fecha la más reciente.. |
 | Criterios de aceptación | * Debe mostrar el listado de compras de boletas realizadas por el usuario |
 |  | * Cada registro debe mostrar los siguientes campos: Nombre del evento, Número de boletas compradas, Ubicaciones (Ejemplo: K11), Valor a pagar, Estado de la compra (Reservada, Pagada o Cancelada por no pago), Fecha del evento|
 |  | * El listado debe mostrarse ordenado por fecha del evento, mostrando primero los eventos más recientes |
