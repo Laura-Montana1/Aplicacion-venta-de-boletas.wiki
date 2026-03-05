@@ -11,6 +11,7 @@
 
 #### Diseño UML de la solucion
 * [Diseño](Diseño)
+***
 
 #### Version anterior
 * [Casos de Uso](Casos-de-Uso)
