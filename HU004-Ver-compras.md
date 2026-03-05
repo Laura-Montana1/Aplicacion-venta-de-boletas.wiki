@@ -9,7 +9,7 @@
 |  | * El usuario debe poder visualizar el estado actual de cada compra |
 |  | * En caso de error al cargar el listado, el sistema debe notificar al usuario |
 | Mockups | <img width="1633" height="236" alt="image" src="https://github.com/user-attachments/assets/42e6435f-6a40-48b8-8225-f2701495b2df" /> |
-| Autor | @Danielap05 |
+| Autor | @Daniela Perez |
 
 ### Revisión 
 | Criterio     | Comentario        | Realizado por | Solucionado |
