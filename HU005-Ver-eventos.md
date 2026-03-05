@@ -7,7 +7,7 @@
 | | * El usuario debe poder identificar fácilmente si un evento tiene boletas disponibles |
 | | * La información mostrada debe actualizarse cuando se creen nuevos eventos o se vendan boletas |
 | Mockups |<img width="1500" height="600" alt="image" src="https://github.com/user-attachments/assets/16e6f6b1-ee63-40ed-b114-13c83019ada2" />|
-| Autor | @LauraMontaña |
+| Autor | @Daniela Peréz |
 
 ### Revisión
 | Criterio     | Comentario        | Realizado por | Solucionado |
