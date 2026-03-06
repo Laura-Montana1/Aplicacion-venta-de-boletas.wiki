@@ -11,6 +11,7 @@
 
 #### Diseño UML de la solucion
 * [Diseño](Diseño)
+*[Diseño UML de la solución](Diseño-UML-de-la-solución)
 ***
 
 #### Version anterior
