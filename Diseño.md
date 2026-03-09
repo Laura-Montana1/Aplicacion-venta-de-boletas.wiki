@@ -1,4 +1,4 @@
-[Prototipo]( https://www.figma.com/make/7oY2cxIsvMONxadkJvckid/TicketPro?p=f&fullscreen=1)
+
 
 
 <img width="1166" height="834" alt="image" src="https://github.com/user-attachments/assets/500793b5-bc45-43ac-9af7-4b994971f773" />
